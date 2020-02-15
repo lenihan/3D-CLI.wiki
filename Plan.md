@@ -25,7 +25,7 @@
         * **ConvertFrom-Mpeg**
     * Audio
         * **ConvertFrom-Wav**
-* Create new 
+* Create new basic types
     * **New-Matrix**
     * **New-Vector**
     * **New-Point**
@@ -35,7 +35,12 @@
     * **New-Color**
     * **New-Image**
     * **New-Sound**
-* Create new composite objects (from https://en.wikipedia.org/wiki/List_of_common_3D_test_models)
+* Create composite objects
+    * **New-Sphere**
+    * **New-Cube**
+    * **New-Circle**
+    * **New-Square**
+* Create new test objects (from https://en.wikipedia.org/wiki/List_of_common_3D_test_models)
     * **New-UtahTeapot**
     * **New-StanfordBunny**
     * **New-VwBug**
