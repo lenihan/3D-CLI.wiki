@@ -25,6 +25,16 @@
         * **ConvertFrom-Mpeg**
     * Audio
         * **ConvertFrom-Wav**
+* Create new objects
+    * **New-Matrix**
+    * **New-Vector**
+    * **New-Point**
+    * **New-Face**
+    * **New-Edge**
+    * **New-Normal**
+    * **New-Color**
+    * **New-Image**
+    * **New-Sound**
 
 
 
