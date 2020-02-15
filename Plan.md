@@ -6,11 +6,25 @@
 
 # Plan
 * Load file into memory
-    * Use existing Get-Content
-* Convert from data in memory to custom PSObject
+    * Use existing **Get-Content**
+* Convert from data in memory to custom PSObjects
     * 3d
+        * **ConvertFrom-Ply**
+        * **ConvertFrom-Obj**
+        * **ConvertFrom-Fbx**
+        * **ConvertFrom-Gltf**
+        * **ConvertFrom-Alembic**
+        * **ConvertFrom-Collada**
     * 2d
+        * **ConvertFrom-Png**
+        * **ConvertFrom-Jpeg**
+        * **ConvertFrom-Openexr**
+        * **ConvertFrom-Gif**
+        * **ConvertFrom-Mp4**
+        * **ConvertFrom-Avi**
+        * **ConvertFrom-Mpeg**
     * Audio
+        * **ConvertFrom-Wav**
 
 
 
