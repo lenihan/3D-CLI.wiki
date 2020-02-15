@@ -25,7 +25,7 @@
         * **ConvertFrom-Mpeg**
     * Audio
         * **ConvertFrom-Wav**
-* Create new objects
+* Create new 
     * **New-Matrix**
     * **New-Vector**
     * **New-Point**
@@ -35,7 +35,10 @@
     * **New-Color**
     * **New-Image**
     * **New-Sound**
-
+* Create new composite objects (from https://en.wikipedia.org/wiki/List_of_common_3D_test_models)
+    * **New-UtahTeapot**
+    * **New-StanfordBunny**
+    * **New-VwBug**
 
 
 * Save memory to file
